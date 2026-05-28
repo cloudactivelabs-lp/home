@@ -35,7 +35,7 @@ const About = () => {
      
         <div>
           <Image
-            src="/images/about-us.jpg"
+            src="/home/images/about-us.jpg"
             alt="Team collaboration"
             width={700}
             height={500}
