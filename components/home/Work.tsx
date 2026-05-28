@@ -30,7 +30,7 @@ const Work = () => {
             <div className="relative aspect-[16/10] overflow-hidden bg-[linear-gradient(135deg,rgba(0,121,168,0.12),rgba(40,165,111,0.09))]">
  
               <Image
-                src="/images/oem.png"
+                src="/home/images/oem.png"
                 alt="OEM Used Auto Parts"
                 fill
                 sizes="100vw"
@@ -54,7 +54,7 @@ const Work = () => {
             <div className="relative aspect-[16/10] overflow-hidden bg-[linear-gradient(135deg,rgba(0,121,168,0.12),rgba(40,165,111,0.09))]">
  
               <Image
-                src="/images/get.png"
+                src="/home/images/get.png"
                 alt="Get Lit"
                 fill
                 sizes = "100vw"
@@ -78,7 +78,7 @@ const Work = () => {
             <div className="relative aspect-[16/10] overflow-hidden bg-[linear-gradient(135deg,rgba(0,121,168,0.12),rgba(40,165,111,0.09))]">
  
               <Image
-                src="/images/stepping.png"
+                src="/home/images/stepping.png"
                 alt="Stepping Forward LA"
                 fill
                 sizes="100vw"

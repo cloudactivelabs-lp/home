@@ -10,7 +10,7 @@ const Footer = () => {
         <div>
           <Link href="/" className="mb-4 inline-flex items-center">
             <Image
-              src="/images/logo.png"
+              src="/home/images/logo.png"
               alt="CloudActive Labs"
               width={215}
               height={60}
