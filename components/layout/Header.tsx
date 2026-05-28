@@ -9,7 +9,7 @@ const Header = () => {
       
         <Link href="/" className="inline-flex min-w-[190px] items-center">
           <Image
-            src="/images/logo.png"
+            src="/home/images/logo.png"
             alt="CloudActive Labs"
             width={215}
             height={60}

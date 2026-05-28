@@ -32,7 +32,7 @@ const Services = () => {
             </span>
  
             <Image
-              src="/images/product.png"
+              src="/home/images/product.png"
               alt="Product Engineering"
               width={500}
               height={200}
@@ -58,7 +58,7 @@ const Services = () => {
             </span>
  
             <Image
-              src="/images/web.png"
+              src="/home/images/web.png"
               alt="Web Development"
              width={500}
               height={200}
@@ -83,7 +83,7 @@ const Services = () => {
             </span>
  
             <Image
-              src="/images/mobile.png"
+              src="/home/images/mobile.png"
               alt="Mobile Development"
               width={500}
               height={200}
@@ -108,7 +108,7 @@ const Services = () => {
             </span>
  
             <Image
-              src="/images/dedicated.png"
+              src="/home/images/dedicated.png"
               alt="Dedicated Teams"
               width={500}
               height={200}
@@ -133,7 +133,7 @@ const Services = () => {
             </span>
  
             <Image
-              src="/images/cloud.png"
+              src="/home/images/cloud.png"
               alt="Cloud Services"
               width={500}
               height={200}
@@ -158,7 +158,7 @@ const Services = () => {
             </span>
  
             <Image
-              src="/images/ai.png"
+              src="/home/images/ai.png"
               alt="AI ML"
               width={500}
               height={200}
