@@ -82,7 +82,7 @@ const Hero = () => {
         <div className="relative min-h-[480px]">
           
           <Image
-            src="/images/hero-image.png"
+            src="/home/images/hero-image.png"
             alt="SEO Dashboard preview"
             width={700}
             height={600}
