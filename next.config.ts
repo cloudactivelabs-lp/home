@@ -1,7 +1,10 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: 'export', // Ye line Next.js ko HTML me convert karegi
+  basePath: '/home', // Aapki repository ka naam
+  images: {
+    unoptimized: true, // GitHub Pages par images chalane ke liye zaroori hai
+  },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
